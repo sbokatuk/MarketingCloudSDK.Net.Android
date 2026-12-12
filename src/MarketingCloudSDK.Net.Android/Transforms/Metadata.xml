@@ -64,11 +64,8 @@
   -->
   <remove-node path="/api/package[@name='com.salesforce.marketingcloud.util']/class[@name='Preconditions']" />
 
-  <!--
-    InboxMessage carries a String field literally named 'inboxMessage' (the raw payload), which
-    property-ifies to a member named like its enclosing type (CS0542).
-  -->
-  <attr path="/api/package[@name='com.salesforce.marketingcloud.messages.inbox']/class[@name='InboxMessage']/field[@name='inboxMessage']" name="managedName">InboxMessageJson</attr>
+  <!-- The Java field inboxMessage on InboxMessage projects to the enclosing type's C# name (CS0542). -->
+  <attr path="/api/package[@name='com.salesforce.marketingcloud.inboxmodels']/class[@name='InboxMessage']/field[@name='inboxMessage']" name="managedName">StyledMessage</attr>
 
   <!--
     ProximityManager declares BOTH the MCComponent interface method componentState() and a

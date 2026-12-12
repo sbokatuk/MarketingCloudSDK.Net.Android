@@ -12,7 +12,7 @@ public sealed record SmokeTest(string Name, Func<Task> Execute);
 /// <summary>
 /// Drives the real, packed bindings on a real Android runtime. No credentials: the configuration
 /// below points at no tenant, so nothing registers anywhere - what is being proven is that the
-/// native classes across all seven shipped .aars (plus the SFMCSDK.Net.Android dependency's two)
+/// native classes across all nine shipped .aars (plus the SFMCSDK.Net.Android dependency's two)
 /// are present, the JNI surface works, and configuration reaches the SDK.
 /// </summary>
 public static class SmokeTests
@@ -44,6 +44,8 @@ public static class SmokeTests
             foreach (var marker in new[]
             {
                 "com.salesforce.marketingcloud.MarketingCloudSdk",                    // marketingcloudsdk
+                "com.salesforce.marketingcloud.inboxfeature.InboxFeature",
+                "com.salesforce.marketingcloud.inboxmodels.InboxAnalyticsRow",
                 "com.salesforce.marketingcloud.pushfeature.BuildConfig",              // pushfeaturemodule
                 "com.salesforce.marketingcloud.pushmodels.BuildConfig",               // pushmodelsmodule
                 "com.salesforce.marketingcloud.inappmessagingfeature.BuildConfig",    // inappmessagingfeaturemodule

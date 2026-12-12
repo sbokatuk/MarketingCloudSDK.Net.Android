@@ -6,7 +6,7 @@
     <SfmcPackageId>MarketingCloudSDK.Net.Android</SfmcPackageId>
     <!-- The umbrella and pushfeaturemodule import Google-hosted BOMs; see Sfmc.Binding.props. -->
     <SfmcResolveArtifactsDirectly>true</SfmcResolveArtifactsDirectly>
-    <Description>.NET for Android bindings for the Salesforce Marketing Cloud MobilePush module (com.salesforce.marketingcloud:marketingcloudsdk) - push registration, inbox, in-app messages, geofence and beacon messaging - plus the modular feature .aars of the Unified SDK architecture. Successor to the sfmc-net-bindings-mobile packages, at the v11 generation.</Description>
+    <Description>.NET for Android bindings for the Salesforce Marketing Cloud MobilePush module (com.salesforce.marketingcloud:marketingcloudsdk) - push registration, inbox, in-app messages, geofence and beacon messaging - plus the modular feature .aars of the Unified SDK architecture. Successor to the sfmc-net-bindings-mobile packages, at the v12 generation.</Description>
   </PropertyGroup>
 
   <Import Project="../Sfmc.Binding.props" />
@@ -42,6 +42,10 @@
                        Version="$(SfmcInAppMessagingFeatureVersion)" />
     <SfmcMavenArtifact Include="com.salesforce.marketingcloud:inappmessagingmodelsmodule"
                        Version="$(SfmcInAppMessagingModelsVersion)" Bind="true" />
+    <SfmcMavenArtifact Include="com.salesforce.marketingcloud:inboxfeaturemodule"
+                       Version="$(SfmcInboxFeatureVersion)" Bind="true" />
+    <SfmcMavenArtifact Include="com.salesforce.marketingcloud:inboxmodelsmodule"
+                       Version="$(SfmcInboxModelsVersion)" Bind="true" />
     <SfmcMavenArtifact Include="com.salesforce.marketingcloud:common"
                        Version="$(SfmcCommonVersion)" />
     <SfmcMavenArtifact Include="com.salesforce.marketingcloud:legacy-crypto"

@@ -3,7 +3,7 @@
 # Keep-rules for consuming Android applications that build with R8 (AndroidLinkTool=r8).
 # See the .targets alongside for why .NET for Android needs these shipped explicitly.
 
-# ---- upstream consumer rules (marketingcloudsdk-11.0.1.aar proguard.txt), shipped verbatim ----
+# ---- upstream consumer rules (marketingcloudsdk-12.0.0.aar proguard.txt), shipped verbatim ----
 # AltBeacon might not be added by customer
 -dontwarn org.altbeacon.**
 # Locations might not be added by customer
@@ -14,7 +14,7 @@
 -keep interface com.salesforce.marketingcloud.** { *; }
 -keep enum com.salesforce.marketingcloud.** { *; }
 -dontwarn com.salesforce.marketingcloud.**
-# ---- upstream consumer rules (pushfeaturemodule-2.0.1.aar proguard.txt), shipped verbatim ----
+# ---- upstream consumer rules (pushfeaturemodule-2.1.0.aar proguard.txt), shipped verbatim ----
 # Consumer ProGuard rules
 # These rules are applied to consumer applications to prevent ProGuard crashes
 
@@ -34,7 +34,7 @@
 
 # Prevent obfuscation warnings
 -dontwarn com.salesforce.marketingcloud.**
-# ---- upstream consumer rules (pushmodelsmodule-1.0.3.aar proguard.txt), shipped verbatim ----
+# ---- upstream consumer rules (pushmodelsmodule-1.1.0.aar proguard.txt), shipped verbatim ----
 # Consumer ProGuard rules
 # These rules are applied to consumer applications to prevent ProGuard crashes
 
@@ -54,7 +54,7 @@
 
 # Prevent obfuscation warnings
 -dontwarn com.salesforce.marketingcloud.**
-# ---- upstream consumer rules (inappmessagingfeaturemodule-1.0.1.aar proguard.txt), shipped verbatim ----
+# ---- upstream consumer rules (inappmessagingfeaturemodule-1.1.1.aar proguard.txt), shipped verbatim ----
 # Consumer ProGuard rules
 # These rules are applied to consumer applications to prevent ProGuard crashes
 
@@ -74,7 +74,47 @@
 
 # Prevent obfuscation warnings
 -dontwarn com.salesforce.marketingcloud.**
-# ---- upstream consumer rules (inappmessagingmodelsmodule-1.0.1.aar proguard.txt), shipped verbatim ----
+# ---- upstream consumer rules (inappmessagingmodelsmodule-1.1.0.aar proguard.txt), shipped verbatim ----
+# Consumer ProGuard rules
+# These rules are applied to consumer applications to prevent ProGuard crashes
+
+# Keep Everything in the SDK Package
+-keep class com.salesforce.marketingcloud.** { *; }
+-keep @interface com.salesforce.marketingcloud.**
+-keep enum com.salesforce.marketingcloud.** { *; }
+# Android Parcelable patterns.
+-keepclassmembers class com.salesforce.marketingcloud.** implements android.os.Parcelable {
+    public static final android.os.Parcelable$Creator CREATOR;
+}
+-keepnames class com.salesforce.marketingcloud.** implements android.os.Parcelable
+
+# Firebase messaging protection for consumers
+-keep class com.google.firebase.messaging.** { *; }
+-dontwarn com.google.firebase.messaging.**
+
+# Prevent obfuscation warnings
+-dontwarn com.salesforce.marketingcloud.**
+# ---- upstream consumer rules (inboxfeaturemodule-1.0.0.aar proguard.txt), shipped verbatim ----
+# Consumer ProGuard rules
+# These rules are applied to consumer applications to prevent ProGuard crashes
+
+# Keep Everything in the SDK Package
+-keep class com.salesforce.marketingcloud.** { *; }
+-keep @interface com.salesforce.marketingcloud.**
+-keep enum com.salesforce.marketingcloud.** { *; }
+# Android Parcelable patterns.
+-keepclassmembers class com.salesforce.marketingcloud.** implements android.os.Parcelable {
+    public static final android.os.Parcelable$Creator CREATOR;
+}
+-keepnames class com.salesforce.marketingcloud.** implements android.os.Parcelable
+
+# Firebase messaging protection for consumers
+-keep class com.google.firebase.messaging.** { *; }
+-dontwarn com.google.firebase.messaging.**
+
+# Prevent obfuscation warnings
+-dontwarn com.salesforce.marketingcloud.**
+# ---- upstream consumer rules (inboxmodelsmodule-1.0.0.aar proguard.txt), shipped verbatim ----
 # Consumer ProGuard rules
 # These rules are applied to consumer applications to prevent ProGuard crashes
 

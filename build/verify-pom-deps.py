@@ -53,6 +53,8 @@ IN_REPO = {
     "com.salesforce.marketingcloud:pushmodelsmodule": "SfmcPushModelsVersion",
     "com.salesforce.marketingcloud:inappmessagingfeaturemodule": "SfmcInAppMessagingFeatureVersion",
     "com.salesforce.marketingcloud:inappmessagingmodelsmodule": "SfmcInAppMessagingModelsVersion",
+    "com.salesforce.marketingcloud:inboxfeaturemodule": "SfmcInboxFeatureVersion",
+    "com.salesforce.marketingcloud:inboxmodelsmodule": "SfmcInboxModelsVersion",
     "com.salesforce.marketingcloud:common": "SfmcCommonVersion",
     "com.salesforce.marketingcloud:legacy-crypto": "SfmcLegacyCryptoVersion",
 }
@@ -99,6 +101,8 @@ def main() -> int:
         ("pushmodelsmodule", prop("SfmcPushModelsVersion")),
         ("inappmessagingfeaturemodule", prop("SfmcInAppMessagingFeatureVersion")),
         ("inappmessagingmodelsmodule", prop("SfmcInAppMessagingModelsVersion")),
+        ("inboxfeaturemodule", prop("SfmcInboxFeatureVersion")),
+        ("inboxmodelsmodule", prop("SfmcInboxModelsVersion")),
         ("common", prop("SfmcCommonVersion")),
         ("legacy-crypto", prop("SfmcLegacyCryptoVersion")),
     ]
@@ -145,7 +149,7 @@ def main() -> int:
             print(f"  - {failure}", file=sys.stderr)
         return 1
 
-    print(f"verified {checked} declared dependencies against 7 .poms")
+    print(f"verified {checked} declared dependencies against {len(poms)} .poms")
     return 0
 
 
