@@ -22,6 +22,9 @@ MarketingCloudSDK.Net.Android	marketingcloudsdk	SFMCSDK.Net.Android
 #   common                       not packages of their own.
 #   legacy-crypto
 #
+#   inboxfeaturemodule          Included in the MobilePush umbrella with the other feature modules.
+#   inboxmodelsmodule           Supplies the inbox model types used by the SDK.
+#
 #   sfmcsdk                      The SFMC SDK core, bound by the sibling repository
 #   common-internal              SFMCSDK.Net.Android, which this package depends on - mirroring
 #                                how the native umbrella depends on sfmcsdk.

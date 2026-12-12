@@ -13,8 +13,8 @@
       the sibling SFMCSDK.Net.Android repository, so src/Sfmc.Binding.props and the build scripts
       stay a one-file port between the two.
     -->
-    <SfmcNativeVersion>11.0.1</SfmcNativeVersion>
-    <SfmcBindingRevision>2</SfmcBindingRevision>
+    <SfmcNativeVersion>12.0.0</SfmcNativeVersion>
+    <SfmcBindingRevision>1</SfmcBindingRevision>
     <VersionPrefix>$(SfmcNativeVersion).$(SfmcBindingRevision)</VersionPrefix>
 
     <!--
@@ -24,10 +24,12 @@
       is one edit plus a checksum regeneration; verify-pom-deps.py fails the build when any falls
       out of step with the .pom.
     -->
-    <SfmcPushFeatureVersion>2.0.1</SfmcPushFeatureVersion>
-    <SfmcPushModelsVersion>1.0.3</SfmcPushModelsVersion>
-    <SfmcInAppMessagingFeatureVersion>1.0.1</SfmcInAppMessagingFeatureVersion>
-    <SfmcInAppMessagingModelsVersion>1.0.1</SfmcInAppMessagingModelsVersion>
+    <SfmcPushFeatureVersion>2.1.0</SfmcPushFeatureVersion>
+    <SfmcPushModelsVersion>1.1.0</SfmcPushModelsVersion>
+    <SfmcInAppMessagingFeatureVersion>1.1.1</SfmcInAppMessagingFeatureVersion>
+    <SfmcInAppMessagingModelsVersion>1.1.0</SfmcInAppMessagingModelsVersion>
+    <SfmcInboxFeatureVersion>1.0.0</SfmcInboxFeatureVersion>
+    <SfmcInboxModelsVersion>1.0.0</SfmcInboxModelsVersion>
     <SfmcCommonVersion>1.0.1</SfmcCommonVersion>
     <SfmcLegacyCryptoVersion>1.0.3</SfmcLegacyCryptoVersion>
 
@@ -37,7 +39,7 @@
       3.1.1, which is exactly what the marketingcloudsdk 11.0.1 .pom demands; verify-pom-deps.py
       checks that equivalence on every CI run.
     -->
-    <SfmcCorePackageVersion>3.1.1.1</SfmcCorePackageVersion>
+    <SfmcCorePackageVersion>3.3.0.1</SfmcCorePackageVersion>
   </PropertyGroup>
 
   <!--

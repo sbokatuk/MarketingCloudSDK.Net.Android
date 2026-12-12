@@ -29,6 +29,8 @@ pushfeaturemodule $(prop SfmcPushFeatureVersion)
 pushmodelsmodule $(prop SfmcPushModelsVersion)
 inappmessagingfeaturemodule $(prop SfmcInAppMessagingFeatureVersion)
 inappmessagingmodelsmodule $(prop SfmcInAppMessagingModelsVersion)
+inboxfeaturemodule $(prop SfmcInboxFeatureVersion)
+inboxmodelsmodule $(prop SfmcInboxModelsVersion)
 common $(prop SfmcCommonVersion)
 legacy-crypto $(prop SfmcLegacyCryptoVersion)"
 

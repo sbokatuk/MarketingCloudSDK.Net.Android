@@ -45,6 +45,8 @@ public static class Packages
         ("MarketingCloudSDK.Net.Android", "pushmodelsmodule", 100_000),
         ("MarketingCloudSDK.Net.Android", "inappmessagingfeaturemodule", 100_000),
         ("MarketingCloudSDK.Net.Android", "inappmessagingmodelsmodule", 50_000),
+        ("MarketingCloudSDK.Net.Android", "inboxfeaturemodule", 5_000),
+        ("MarketingCloudSDK.Net.Android", "inboxmodelsmodule", 5_000),
         ("MarketingCloudSDK.Net.Android", "common", 2_000),
         ("MarketingCloudSDK.Net.Android", "legacy-crypto", 5_000),
     ];
